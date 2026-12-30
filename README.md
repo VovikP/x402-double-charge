@@ -28,7 +28,7 @@ The buyer's app retries once after a failure. Each cell shows how many payments 
 
 In the last five cases `payOnce` protects the money but doesn't get you the result. The seller has been paid and has to deliver. You get an error with the payment's nonce, which the seller can look up on chain.
 
-It happens with real sellers too. In [a test on Base mainnet](https://github.com/x402-foundation/x402/issues/4367), a buyer dropped the connection after two seconds and retried. 5 of 10 sellers collected twice.
+It happens with real sellers too. In [a test on Base mainnet](https://github.com/x402-foundation/x402/issues/4367#issuecomment-8014010993), a buyer dropped the connection after two seconds and retried with a new signature. Three first calls were really cut off, and two of those ended up paid twice.
 
 ## Use it
 
