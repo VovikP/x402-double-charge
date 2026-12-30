@@ -1,0 +1,20 @@
+{
+  "name": "x402-double-charge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shows when a retry pays twice with the standard x402 client, and a small wrapper that pays once",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@x402/evm": "2.35.0",
+    "@x402/express": "2.35.0",
+    "@x402/fetch": "2.35.0",
+    "express": "5.3.0",
+    "viem": "2.58.16"
+  }
+}
